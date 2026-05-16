@@ -1,0 +1,30 @@
+[
+  {
+    "id": "3a3d6b6b",
+    "title": "AI & The Future of Work",
+    "content": "Artificial intelligence is rapidly transforming industries...",
+    "createdAt": "2026-05-16T10:56:16.159663+00:00",
+    "updatedAt": "2026-05-16T10:56:16.159663+00:00"
+  },
+  {
+    "id": "demo01",
+    "title": "AI & The Future of Work",
+    "content": "Artificial intelligence is rapidly transforming industries. Machine learning models are now capable of performing tasks that were once exclusively human — from creative writing to complex decision-making.\n\nKey trends to watch:\n- Large language models becoming commodity infrastructure\n- Agentic AI workflows replacing multi-step manual processes\n- Human-AI collaboration patterns redefining job roles\n- New job categories emerging (Prompt Engineers, AI Trainers)\n\nThe question is not whether AI will change work, but how fast and how deeply.",
+    "createdAt": "2024-01-15T10:00:00+00:00",
+    "updatedAt": "2024-01-15T10:00:00+00:00"
+  },
+  {
+    "id": "demo02",
+    "title": "Startup Ideas 2024",
+    "content": "Brainstorming session for potential startup ideas:\n\n1. AI-powered legal document review\n2. Personalised nutrition via continuous glucose monitoring\n3. B2B SaaS for AI model governance\n4. EdTech platform with adaptive AI tutors\n5. Climate tech: carbon credit marketplace\n\nFocus areas: B2B SaaS with high margins and recurring revenue. Target underserved markets where incumbents are slow to adopt AI.",
+    "createdAt": "2024-01-16T09:30:00+00:00",
+    "updatedAt": "2024-01-16T09:30:00+00:00"
+  },
+  {
+    "id": "demo03",
+    "title": "Learning Roadmap: System Design",
+    "content": "Goals for this quarter:\n\n[ ] Complete distributed systems course\n[ ] Read Designing Data-Intensive Applications\n[ ] Build a mini distributed key-value store\n[ ] Study CAP theorem deeply\n[ ] Practice 20 system design interview problems\n\nResources:\n- Martin Kleppmann book\n- ByteByteGo newsletter\n- Grokking System Design course",
+    "createdAt": "2024-01-17T08:00:00+00:00",
+    "updatedAt": "2024-01-17T08:00:00+00:00"
+  }
+]
