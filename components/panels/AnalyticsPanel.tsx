@@ -15,7 +15,6 @@ import {
   LineElement,
   Filler
 } from 'chart.js';
-// @ts-expect-error react-chartjs-2 TS resolution bug
 import { Bar, Radar } from 'react-chartjs-2';
 import { wordCount } from "@/lib/utils";
 
